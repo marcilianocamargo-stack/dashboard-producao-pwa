@@ -12698,8 +12698,8 @@
     "2026-11-28": {
       "data": "2026-11-28",
       "dia": {
-        "peso": 3225.09,
-        "chapas": 16215,
+        "peso": 3461.43,
+        "chapas": 17745,
         "velocidade": 0,
         "papeis": [
           {
@@ -12729,8 +12729,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 3955,
-            "peso": 654.26
+            "chapas": 5485,
+            "peso": 890.6
           }
         ],
         "clientes": [
@@ -12746,14 +12746,14 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 466.17,
-            "chapas": 3335
+            "peso": 702.51,
+            "chapas": 4865
           }
         ]
       },
       "total": {
-        "peso": 3225.09,
-        "chapas": 16215,
+        "peso": 3461.43,
+        "chapas": 17745,
         "velocidade": 0,
         "papeis": [
           {
@@ -12783,8 +12783,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 3955,
-            "peso": 654.26
+            "chapas": 5485,
+            "peso": 890.6
           }
         ],
         "clientes": [
@@ -12800,8 +12800,8 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 466.17,
-            "chapas": 3335
+            "peso": 702.51,
+            "chapas": 4865
           }
         ]
       }
