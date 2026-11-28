@@ -12782,27 +12782,27 @@
         ]
       },
       "noite": {
-        "peso": 79.44,
-        "chapas": 390,
+        "peso": 158.88,
+        "chapas": 780,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 390,
-            "peso": 79.44
+            "chapas": 780,
+            "peso": 158.88
           }
         ],
         "clientes": [
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 79.44,
-            "chapas": 390
+            "peso": 158.88,
+            "chapas": 780
           }
         ]
       },
       "total": {
-        "peso": 7745.87,
-        "chapas": 27040,
+        "peso": 7825.31,
+        "chapas": 27430,
         "velocidade": 0,
         "papeis": [
           {
@@ -12817,8 +12817,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 1825,
-            "peso": 271.31
+            "chapas": 2215,
+            "peso": 350.75
           },
           {
             "papel": "P60B",
@@ -12864,8 +12864,8 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 1227.14,
-            "chapas": 8720
+            "peso": 1306.58,
+            "chapas": 9110
           },
           {
             "cliente": "STAR VALE CARTONAGEM",
