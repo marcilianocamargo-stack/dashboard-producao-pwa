@@ -12698,8 +12698,8 @@
     "2026-11-28": {
       "data": "2026-11-28",
       "dia": {
-        "peso": 7107.83,
-        "chapas": 23270,
+        "peso": 7414.33,
+        "chapas": 24435,
         "velocidade": 0,
         "papeis": [
           {
@@ -12729,8 +12729,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 6735,
-            "peso": 1083.69
+            "chapas": 7900,
+            "peso": 1390.19
           },
           {
             "papel": "P60C",
@@ -12756,8 +12756,8 @@
           },
           {
             "cliente": "TOLECAIXAS",
-            "peso": 615.14,
-            "chapas": 2640
+            "peso": 921.64,
+            "chapas": 3805
           },
           {
             "cliente": "DR EMBALAGENS",
@@ -12782,8 +12782,8 @@
         ]
       },
       "total": {
-        "peso": 7107.83,
-        "chapas": 23270,
+        "peso": 7414.33,
+        "chapas": 24435,
         "velocidade": 0,
         "papeis": [
           {
@@ -12813,8 +12813,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 6735,
-            "peso": 1083.69
+            "chapas": 7900,
+            "peso": 1390.19
           },
           {
             "papel": "P60C",
@@ -12840,8 +12840,8 @@
           },
           {
             "cliente": "TOLECAIXAS",
-            "peso": 615.14,
-            "chapas": 2640
+            "peso": 921.64,
+            "chapas": 3805
           },
           {
             "cliente": "DR EMBALAGENS",
