@@ -12782,8 +12782,8 @@
         ]
       },
       "noite": {
-        "peso": 2675.43,
-        "chapas": 15350,
+        "peso": 2856.75,
+        "chapas": 16685,
         "velocidade": 0,
         "papeis": [
           {
@@ -12795,6 +12795,11 @@
             "papel": "P50B",
             "chapas": 10215,
             "peso": 1677.36
+          },
+          {
+            "papel": "P45B",
+            "chapas": 1335,
+            "peso": 181.32
           }
         ],
         "clientes": [
@@ -12802,12 +12807,17 @@
             "cliente": "DR EMBALAGENS",
             "peso": 2675.43,
             "chapas": 15350
+          },
+          {
+            "cliente": "SÃO MIGUEL",
+            "peso": 181.32,
+            "chapas": 1335
           }
         ]
       },
       "total": {
-        "peso": 10341.86,
-        "chapas": 42000,
+        "peso": 10523.18,
+        "chapas": 43335,
         "velocidade": 0,
         "papeis": [
           {
@@ -12832,8 +12842,8 @@
           },
           {
             "papel": "P45B",
-            "chapas": 1580,
-            "peso": 481.37
+            "chapas": 2915,
+            "peso": 662.69
           },
           {
             "papel": "PW40B",
@@ -12864,8 +12874,8 @@
         "clientes": [
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 2143.78,
-            "chapas": 10240
+            "peso": 2325.1,
+            "chapas": 11575
           },
           {
             "cliente": "TOLECAIXAS",
