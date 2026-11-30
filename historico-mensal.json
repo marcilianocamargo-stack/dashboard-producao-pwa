@@ -12972,8 +12972,8 @@
         ]
       },
       "noite": {
-        "peso": 1193.67,
-        "chapas": 5355,
+        "peso": 1243.2,
+        "chapas": 5415,
         "velocidade": 0,
         "papeis": [
           {
@@ -12983,8 +12983,8 @@
           },
           {
             "papel": "P55D",
-            "chapas": 350,
-            "peso": 288.94
+            "chapas": 410,
+            "peso": 338.47
           }
         ],
         "clientes": [
@@ -12995,14 +12995,14 @@
           },
           {
             "cliente": "FORBOX",
-            "peso": 288.94,
-            "chapas": 350
+            "peso": 338.47,
+            "chapas": 410
           }
         ]
       },
       "total": {
-        "peso": 5988.72,
-        "chapas": 28685,
+        "peso": 6038.25,
+        "chapas": 28745,
         "velocidade": 0,
         "papeis": [
           {
@@ -13027,8 +13027,8 @@
           },
           {
             "papel": "P55D",
-            "chapas": 350,
-            "peso": 288.94
+            "chapas": 410,
+            "peso": 338.47
           }
         ],
         "clientes": [
@@ -13059,8 +13059,8 @@
           },
           {
             "cliente": "FORBOX",
-            "peso": 288.94,
-            "chapas": 350
+            "peso": 338.47,
+            "chapas": 410
           }
         ]
       }
