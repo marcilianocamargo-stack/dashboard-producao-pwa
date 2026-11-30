@@ -12919,6 +12919,47 @@
           }
         ]
       }
+    },
+    "2026-11-30": {
+      "data": "2026-11-30",
+      "dia": {
+        "peso": 98.88,
+        "chapas": 430,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P45B",
+            "chapas": 430,
+            "peso": 98.88
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "RENOVAPEL",
+            "peso": 98.88,
+            "chapas": 430
+          }
+        ]
+      },
+      "total": {
+        "peso": 98.88,
+        "chapas": 430,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P45B",
+            "chapas": 430,
+            "peso": 98.88
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "RENOVAPEL",
+            "peso": 98.88,
+            "chapas": 430
+          }
+        ]
+      }
     }
   }
 }
