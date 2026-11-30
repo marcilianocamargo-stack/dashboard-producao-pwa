@@ -12923,8 +12923,8 @@
     "2026-11-30": {
       "data": "2026-11-30",
       "dia": {
-        "peso": 3227.21,
-        "chapas": 17290,
+        "peso": 3376.05,
+        "chapas": 18050,
         "velocidade": 0,
         "papeis": [
           {
@@ -12934,8 +12934,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 11070,
-            "peso": 1858.42
+            "chapas": 11830,
+            "peso": 2007.26
           },
           {
             "papel": "P70C",
@@ -12958,12 +12958,17 @@
             "cliente": "HARMONY EMBALAGENS",
             "peso": 553.44,
             "chapas": 1025
+          },
+          {
+            "cliente": "CARTOMIL EMBALAGENS",
+            "peso": 148.84,
+            "chapas": 760
           }
         ]
       },
       "total": {
-        "peso": 3227.21,
-        "chapas": 17290,
+        "peso": 3376.05,
+        "chapas": 18050,
         "velocidade": 0,
         "papeis": [
           {
@@ -12973,8 +12978,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 11070,
-            "peso": 1858.42
+            "chapas": 11830,
+            "peso": 2007.26
           },
           {
             "papel": "P70C",
@@ -12997,6 +13002,11 @@
             "cliente": "HARMONY EMBALAGENS",
             "peso": 553.44,
             "chapas": 1025
+          },
+          {
+            "cliente": "CARTOMIL EMBALAGENS",
+            "peso": 148.84,
+            "chapas": 760
           }
         ]
       }
