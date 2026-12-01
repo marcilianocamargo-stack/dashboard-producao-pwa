@@ -13100,14 +13100,19 @@
     "2026-12-01": {
       "data": "2026-12-01",
       "dia": {
-        "peso": 433.54,
-        "chapas": 2510,
+        "peso": 601.23,
+        "chapas": 3510,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
             "chapas": 2510,
             "peso": 433.54
+          },
+          {
+            "papel": "P50B",
+            "chapas": 1000,
+            "peso": 167.69
           }
         ],
         "clientes": [
@@ -13115,18 +13120,28 @@
             "cliente": "CARTOMIL EMBALAGENS",
             "peso": 433.54,
             "chapas": 2510
+          },
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 167.69,
+            "chapas": 1000
           }
         ]
       },
       "total": {
-        "peso": 433.54,
-        "chapas": 2510,
+        "peso": 601.23,
+        "chapas": 3510,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
             "chapas": 2510,
             "peso": 433.54
+          },
+          {
+            "papel": "P50B",
+            "chapas": 1000,
+            "peso": 167.69
           }
         ],
         "clientes": [
@@ -13134,6 +13149,11 @@
             "cliente": "CARTOMIL EMBALAGENS",
             "peso": 433.54,
             "chapas": 2510
+          },
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 167.69,
+            "chapas": 1000
           }
         ]
       }
