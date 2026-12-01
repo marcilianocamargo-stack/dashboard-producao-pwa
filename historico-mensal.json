@@ -13144,8 +13144,8 @@
         ]
       },
       "noite": {
-        "peso": 1522.6,
-        "chapas": 4580,
+        "peso": 1767.35,
+        "chapas": 4965,
         "velocidade": 0,
         "papeis": [
           {
@@ -13160,8 +13160,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 800,
-            "peso": 83.17
+            "chapas": 1185,
+            "peso": 327.92
           },
           {
             "papel": "P70D",
@@ -13189,18 +13189,23 @@
             "cliente": "FAVINCO EMBALAGENS",
             "peso": 586.25,
             "chapas": 1585
+          },
+          {
+            "cliente": "PCBOX EMBALAGENS",
+            "peso": 244.75,
+            "chapas": 385
           }
         ]
       },
       "total": {
-        "peso": 6508.71,
-        "chapas": 18340,
+        "peso": 6753.46,
+        "chapas": 18725,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 5385,
-            "peso": 1020.02
+            "chapas": 5770,
+            "peso": 1264.77
           },
           {
             "papel": "P50B",
@@ -13258,6 +13263,11 @@
             "cliente": "RENOVAPEL",
             "peso": 398.16,
             "chapas": 1900
+          },
+          {
+            "cliente": "PCBOX EMBALAGENS",
+            "peso": 244.75,
+            "chapas": 385
           }
         ]
       }
