@@ -13144,14 +13144,19 @@
         ]
       },
       "noite": {
-        "peso": 538.19,
-        "chapas": 1095,
+        "peso": 698.98,
+        "chapas": 2180,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P55D",
             "chapas": 1095,
             "peso": 538.19
+          },
+          {
+            "papel": "P45B",
+            "chapas": 1085,
+            "peso": 160.79
           }
         ],
         "clientes": [
@@ -13159,12 +13164,17 @@
             "cliente": "FORBOX",
             "peso": 538.19,
             "chapas": 1095
+          },
+          {
+            "cliente": "RENOVAPEL",
+            "peso": 160.79,
+            "chapas": 1085
           }
         ]
       },
       "total": {
-        "peso": 5524.3,
-        "chapas": 14855,
+        "peso": 5685.09,
+        "chapas": 15940,
         "velocidade": 0,
         "papeis": [
           {
@@ -13186,6 +13196,11 @@
             "papel": "P55D",
             "chapas": 1095,
             "peso": 538.19
+          },
+          {
+            "papel": "P45B",
+            "chapas": 1085,
+            "peso": 160.79
           }
         ],
         "clientes": [
@@ -13213,6 +13228,11 @@
             "cliente": "FORBOX",
             "peso": 538.19,
             "chapas": 1095
+          },
+          {
+            "cliente": "RENOVAPEL",
+            "peso": 160.79,
+            "chapas": 1085
           }
         ]
       }
