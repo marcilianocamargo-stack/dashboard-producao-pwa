@@ -12972,14 +12972,14 @@
         ]
       },
       "noite": {
-        "peso": 2530.43,
-        "chapas": 10680,
+        "peso": 2663.58,
+        "chapas": 10855,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 5365,
-            "peso": 1174.37
+            "chapas": 5540,
+            "peso": 1307.52
           },
           {
             "papel": "P55D",
@@ -13000,8 +13000,8 @@
           },
           {
             "cliente": "FORBOX",
-            "peso": 471.62,
-            "chapas": 585
+            "peso": 604.77,
+            "chapas": 760
           },
           {
             "cliente": "HARMONY EMBALAGENS",
@@ -13021,8 +13021,8 @@
         ]
       },
       "total": {
-        "peso": 7325.48,
-        "chapas": 34010,
+        "peso": 7458.63,
+        "chapas": 34185,
         "velocidade": 0,
         "papeis": [
           {
@@ -13042,8 +13042,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 5365,
-            "peso": 1174.37
+            "chapas": 5540,
+            "peso": 1307.52
           },
           {
             "papel": "P55D",
@@ -13079,8 +13079,8 @@
           },
           {
             "cliente": "FORBOX",
-            "peso": 471.62,
-            "chapas": 585
+            "peso": 604.77,
+            "chapas": 760
           },
           {
             "cliente": "SÃO MIGUEL",
