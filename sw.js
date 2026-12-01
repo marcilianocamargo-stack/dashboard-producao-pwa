@@ -1,13 +1,13 @@
-const CACHE_NAME = "prime-diario-v34";
+const CACHE_NAME = "prime-diario-v35";
 const APP_SHELL = [
   "./",
-  "./periodo.js?v=34",
+  "./periodo.js?v=35",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./telao.html",
   "./telao.js?v=33",
-  "./telao.css?v=33",
+  "./telao.css?v=35",
 ];
 
 self.addEventListener("install", (event) => {

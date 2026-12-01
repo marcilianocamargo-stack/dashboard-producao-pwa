@@ -158,6 +158,38 @@ const pluginKgNaBarra = {
   },
 };
 
+// ------------------------------------------ COMPARAÇÃO COM MÊS ANTERIOR ---
+// Só para mês já fechado (mês passado ou um mês escolhido no seletor) e só
+// se o mês anterior tiver produção no histórico. Semana e mês em andamento
+// não comparam (dariam sempre "caiu", por estarem incompletos).
+function mesAnteriorDe(tipo) {
+  const hoje = new Date();
+  const hoje0 = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
+  let ano, mesIdx;
+  if (tipo === "mes-passado") {
+    const m = new Date(hoje0.getFullYear(), hoje0.getMonth() - 1, 1);
+    ano = m.getFullYear(); mesIdx = m.getMonth();
+  } else if (/^\d{4}-\d{2}$/.test(tipo)) {
+    ano = parseInt(tipo.slice(0, 4), 10); mesIdx = parseInt(tipo.slice(5, 7), 10) - 1;
+  } else {
+    return null;
+  }
+  if (new Date(ano, mesIdx + 1, 0) >= hoje0) return null; // mês ainda em andamento
+  const ant = new Date(ano, mesIdx - 1, 1);
+  const chave = `${ant.getFullYear()}-${String(ant.getMonth() + 1).padStart(2, "0")}`;
+  if (!historicoMensalCompartilhado[chave]) return null;
+  const c = calcularPeriodo(chave);
+  if (c.diasComProducao === 0) return null;
+  return { nome: MESES_PT[ant.getMonth()], dados: c };
+}
+// "▲ 4,0 t (+2,1%) vs outubro" em verde / "▼ ..." em vermelho
+function linhaComparacao(dif, valorTexto, base, nomeMes) {
+  const classe = dif > 0 ? "sobe" : dif < 0 ? "desce" : "igual";
+  const seta = dif > 0 ? "▲" : dif < 0 ? "▼" : "=";
+  const pct = base > 0 ? ` (${fmtSigned((dif / base) * 100, 1)}%)` : "";
+  return `<div class="per-kpi-comp ${classe}">${seta} ${valorTexto}${pct} vs ${nomeMes}</div>`;
+}
+
 // -------------------------------------------------------------- RENDER ---
 function tabelaRanking(titulo, chave, lista, pesoTotal, max) {
   const linhas = lista.slice(0, max).map((x) => {
@@ -194,15 +226,28 @@ function renderPeriodo() {
     return;
   }
 
+  const ant = mesAnteriorDe(periodoSelecionado);
+  const a = ant && ant.dados;
+  const comp = {};
+  if (a) {
+    const difPeso = r.pesoTotal - a.pesoTotal;
+    comp.produzido = linhaComparacao(difPeso, `${fmt(Math.abs(difPeso) / 1000, 1)} t`, a.pesoTotal, ant.nome);
+    const difChapas = r.chapasTotal - a.chapasTotal;
+    comp.chapas = linhaComparacao(difChapas, fmt(Math.abs(difChapas)), a.chapasTotal, ant.nome);
+    const difDias = r.diasComProducao - a.diasComProducao;
+    comp.dias = linhaComparacao(difDias, `${Math.abs(difDias)} dia${Math.abs(difDias) === 1 ? "" : "s"}`, 0, ant.nome);
+    const difMedia = r.mediaPorDia - a.mediaPorDia;
+    comp.media = linhaComparacao(difMedia, `${fmt(Math.abs(difMedia))} kg/dia`, a.mediaPorDia, ant.nome);
+  }
   const kpis = [
-    { rotulo: "PRODUZIDO", valor: `${fmt(r.pesoTotal)} <small>kg</small>`, sub: `${fmt(r.pesoTotal / 1000, 1)} toneladas` },
-    { rotulo: "CHAPAS", valor: fmt(r.chapasTotal), sub: "total do período" },
-    { rotulo: "DIAS COM PRODUÇÃO", valor: String(r.diasComProducao), sub: `${r.diasUteisComProducao} de ${r.diasUteisNoPeriodo} dias úteis` },
-    { rotulo: "MÉDIA POR DIA PRODUZIDO", valor: `${fmt(r.mediaPorDia)} <small>kg</small>`, sub: r.melhor ? `melhor dia: ${ddmm(r.melhor.data)} · ${fmt(r.melhor.peso)} kg` : "—" },
+    { rotulo: "PRODUZIDO", valor: `${fmt(r.pesoTotal)} <small>kg</small>`, sub: `${fmt(r.pesoTotal / 1000, 1)} toneladas`, comp: comp.produzido },
+    { rotulo: "CHAPAS", valor: fmt(r.chapasTotal), sub: "total do período", comp: comp.chapas },
+    { rotulo: "DIAS COM PRODUÇÃO", valor: String(r.diasComProducao), sub: `${r.diasUteisComProducao} de ${r.diasUteisNoPeriodo} dias úteis`, comp: comp.dias },
+    { rotulo: "MÉDIA POR DIA PRODUZIDO", valor: `${fmt(r.mediaPorDia)} <small>kg</small>`, sub: r.melhor ? `melhor dia: ${ddmm(r.melhor.data)} · ${fmt(r.melhor.peso)} kg` : "—", comp: comp.media },
     { rotulo: "TURNO DIA × NOITE", valor: `${fmt(r.pesoDia)} <small>×</small> ${fmt(r.pesoNoite)}`, sub: "kg no turno dia × kg no turno noite" },
   ];
   document.getElementById("per-kpis").innerHTML = kpis.map((k) =>
-    `<div class="per-kpi"><div class="per-kpi-rotulo">${k.rotulo}</div><div class="per-kpi-valor">${k.valor}</div><div class="per-kpi-sub">${k.sub}</div></div>`
+    `<div class="per-kpi"><div class="per-kpi-rotulo">${k.rotulo}</div><div class="per-kpi-valor">${k.valor}</div>${k.comp || ""}<div class="per-kpi-sub">${k.sub}</div></div>`
   ).join("");
 
   document.getElementById("per-papeis").innerHTML = tabelaRanking("Papel", "papel", r.papeis, r.pesoTotal, 10);

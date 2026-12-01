@@ -350,6 +350,10 @@ html, body.tl-body {
 .per-kpi-valor { font-size: 1.45rem; font-weight: bold; color: var(--azul-escuro); line-height: 1.1; }
 .per-kpi-valor small { font-size: .8rem; font-weight: normal; }
 .per-kpi-sub { font-size: .72rem; color: var(--texto-suave); margin-top: 6px; font-style: italic; }
+.per-kpi-comp { display: inline-block; font-size: .78rem; font-weight: bold; margin-top: 7px; padding: 2px 8px; border-radius: 10px; max-width: 100%; box-sizing: border-box; }
+.per-kpi-comp.sobe { color: var(--verde); background: #e8f5e9; }
+.per-kpi-comp.desce { color: #c62828; background: #fdecea; }
+.per-kpi-comp.igual { color: var(--texto-suave); background: var(--azul-claro); }
 
 .per-grafico { background: white; border: 0; border-radius: 14px; box-shadow: var(--sombra); padding: 10px; height: 280px; position: relative; }
 .per-legenda { display: flex; gap: 16px; font-size: .75rem; color: var(--texto-suave); margin: 8px 2px 14px; }
