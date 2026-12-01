@@ -12972,8 +12972,8 @@
         ]
       },
       "noite": {
-        "peso": 2149.19,
-        "chapas": 8935,
+        "peso": 2344.67,
+        "chapas": 10150,
         "velocidade": 0,
         "papeis": [
           {
@@ -12988,8 +12988,8 @@
           },
           {
             "papel": "P45B",
-            "chapas": 3335,
-            "peso": 769.5
+            "chapas": 4550,
+            "peso": 964.98
           }
         ],
         "clientes": [
@@ -13010,20 +13010,20 @@
           },
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 769.5,
-            "chapas": 3335
+            "peso": 964.98,
+            "chapas": 4550
           }
         ]
       },
       "total": {
-        "peso": 6944.24,
-        "chapas": 32265,
+        "peso": 7139.72,
+        "chapas": 33480,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P45B",
-            "chapas": 8530,
-            "peso": 1584.85
+            "chapas": 9745,
+            "peso": 1780.33
           },
           {
             "papel": "P25B",
@@ -13079,8 +13079,8 @@
           },
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 769.5,
-            "chapas": 3335
+            "peso": 964.98,
+            "chapas": 4550
           }
         ]
       }
