@@ -1,7 +1,7 @@
-const CACHE_NAME = "prime-diario-v33";
+const CACHE_NAME = "prime-diario-v34";
 const APP_SHELL = [
   "./",
-  "./periodo.js?v=33",
+  "./periodo.js?v=34",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

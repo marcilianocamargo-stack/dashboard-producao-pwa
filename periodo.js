@@ -102,6 +102,62 @@ function calcularPeriodo(tipo) {
   };
 }
 
+// ------------------------------------------------- KG EM CIMA DA BARRA ---
+// Escreve o kg de cada dia em cima da barra, pequeno, para dar para ler o
+// gráfico só batendo o olho (ou num print mandado pelo WhatsApp).
+// Se o número não couber deitado na largura de um dia (celular, mês
+// inteiro), fica menor; se ainda assim não couber, fica em pé.
+// A decisão é refeita a cada redimensionamento da tela.
+const FONTE_ROTULO = '"Segoe UI", Arial, sans-serif';
+let medidorRotulo = null;
+function larguraTexto(texto, px) {
+  if (!medidorRotulo) medidorRotulo = document.createElement("canvas").getContext("2d");
+  medidorRotulo.font = `600 ${px}px ${FONTE_ROTULO}`;
+  return medidorRotulo.measureText(texto).width;
+}
+function escolherRotulo(textos, larguraDoDia) {
+  const maior = (px) => Math.max(0, ...textos.map((t) => larguraTexto(t, px)));
+  if (maior(11) <= larguraDoDia - 3) return { px: 11, emPe: false, alto: 16 };
+  if (maior(10) <= larguraDoDia - 0.5) return { px: 10, emPe: false, alto: 15 };
+  return { px: 10, emPe: true, alto: Math.ceil(maior(10)) + 8 };
+}
+const pluginKgNaBarra = {
+  id: "kgNaBarra",
+  beforeLayout(chart, _args, opts) {
+    const textos = (opts.textos || []).filter(Boolean);
+    const n = Math.max(1, chart.data.labels.length);
+    // largura de um dia: desconta o eixo do kg (~70px) da largura do gráfico
+    chart.$kgRotulo = escolherRotulo(textos, (chart.width - 70) / n);
+    chart.options.layout.padding = { top: chart.$kgRotulo.alto };
+  },
+  afterDatasetsDraw(chart, _args, opts) {
+    const textos = opts.textos || [];
+    const r = chart.$kgRotulo;
+    if (!r) return;
+    const ctx = chart.ctx;
+    ctx.save();
+    ctx.font = `600 ${r.px}px ${FONTE_ROTULO}`;
+    ctx.fillStyle = "#1b2b40";
+    chart.getDatasetMeta(0).data.forEach((barra, i) => {
+      if (!textos[i]) return;
+      if (r.emPe) {
+        ctx.save();
+        ctx.translate(barra.x, barra.y - 4);
+        ctx.rotate(-Math.PI / 2);
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(textos[i], 0, 0);
+        ctx.restore();
+      } else {
+        ctx.textAlign = "center";
+        ctx.textBaseline = "bottom";
+        ctx.fillText(textos[i], barra.x, barra.y - 3);
+      }
+    });
+    ctx.restore();
+  },
+};
+
 // -------------------------------------------------------------- RENDER ---
 function tabelaRanking(titulo, chave, lista, pesoTotal, max) {
   const linhas = lista.slice(0, max).map((x) => {
@@ -166,6 +222,7 @@ function renderPeriodo() {
       labels: r.dias.map((x) => x.label),
       datasets: [{ label: "Produzido (kg)", data: dados, backgroundColor: cores, borderRadius: 3 }],
     },
+    plugins: [pluginKgNaBarra],
     options: {
       responsive: true,
       maintainAspectRatio: false,
@@ -173,6 +230,7 @@ function renderPeriodo() {
       plugins: {
         legend: { display: false },
         tooltip: { callbacks: { label: (i) => ` ${fmt(i.parsed.y)} kg` } },
+        kgNaBarra: { textos: dados.map((v) => (v > 0 ? fmt(v) : "")) },
       },
       scales: {
         x: { title: { display: true, text: r.semana ? "dia" : "dia do mês", font: { size: 11 } }, ticks: { font: { size: 11 } } },
