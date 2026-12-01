@@ -12972,8 +12972,8 @@
         ]
       },
       "noite": {
-        "peso": 2344.67,
-        "chapas": 10150,
+        "peso": 2397.28,
+        "chapas": 10505,
         "velocidade": 0,
         "papeis": [
           {
@@ -12988,8 +12988,8 @@
           },
           {
             "papel": "P45B",
-            "chapas": 4550,
-            "peso": 964.98
+            "chapas": 4905,
+            "peso": 1017.59
           }
         ],
         "clientes": [
@@ -13012,18 +13012,23 @@
             "cliente": "SÃO MIGUEL",
             "peso": 964.98,
             "chapas": 4550
+          },
+          {
+            "cliente": "RENOVAPEL",
+            "peso": 52.61,
+            "chapas": 355
           }
         ]
       },
       "total": {
-        "peso": 7139.72,
-        "chapas": 33480,
+        "peso": 7192.33,
+        "chapas": 33835,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P45B",
-            "chapas": 9745,
-            "peso": 1780.33
+            "chapas": 10100,
+            "peso": 1832.94
           },
           {
             "papel": "P25B",
@@ -13049,8 +13054,8 @@
         "clientes": [
           {
             "cliente": "RENOVAPEL",
-            "peso": 815.35,
-            "chapas": 5195
+            "peso": 867.96,
+            "chapas": 5550
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
