@@ -12972,14 +12972,14 @@
         ]
       },
       "noite": {
-        "peso": 2954.45,
-        "chapas": 11345,
+        "peso": 3117.77,
+        "chapas": 11520,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 6030,
-            "peso": 1598.39
+            "chapas": 6205,
+            "peso": 1761.71
           },
           {
             "papel": "P55D",
@@ -13017,12 +13017,17 @@
             "cliente": "RENOVAPEL",
             "peso": 52.61,
             "chapas": 355
+          },
+          {
+            "cliente": "RM EMBALAGENS",
+            "peso": 163.32,
+            "chapas": 175
           }
         ]
       },
       "total": {
-        "peso": 7749.5,
-        "chapas": 34675,
+        "peso": 7912.82,
+        "chapas": 34850,
         "velocidade": 0,
         "papeis": [
           {
@@ -13042,8 +13047,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 6030,
-            "peso": 1598.39
+            "chapas": 6205,
+            "peso": 1761.71
           },
           {
             "papel": "P55D",
@@ -13074,8 +13079,8 @@
           },
           {
             "cliente": "RM EMBALAGENS",
-            "peso": 980.32,
-            "chapas": 3040
+            "peso": 1143.64,
+            "chapas": 3215
           },
           {
             "cliente": "FORBOX",
