@@ -13354,14 +13354,19 @@
         ]
       },
       "noite": {
-        "peso": 616.38,
-        "chapas": 410,
+        "peso": 695.5,
+        "chapas": 705,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
             "chapas": 410,
             "peso": 616.38
+          },
+          {
+            "papel": "P55D",
+            "chapas": 295,
+            "peso": 79.12
           }
         ],
         "clientes": [
@@ -13369,12 +13374,17 @@
             "cliente": "RM EMBALAGENS",
             "peso": 616.38,
             "chapas": 410
+          },
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 79.12,
+            "chapas": 295
           }
         ]
       },
       "total": {
-        "peso": 6070.63,
-        "chapas": 11740,
+        "peso": 6149.75,
+        "chapas": 12035,
         "velocidade": 0,
         "papeis": [
           {
@@ -13394,15 +13404,15 @@
           },
           {
             "papel": "P55D",
-            "chapas": 905,
-            "peso": 784.13
+            "chapas": 1200,
+            "peso": 863.25
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 2572.02,
-            "chapas": 4225
+            "peso": 2651.14,
+            "chapas": 4520
           },
           {
             "cliente": "ABAPEL EMBALAGENS",
