@@ -13144,8 +13144,8 @@
         ]
       },
       "noite": {
-        "peso": 2746.35,
-        "chapas": 6505,
+        "peso": 2803.56,
+        "chapas": 6595,
         "velocidade": 0,
         "papeis": [
           {
@@ -13160,8 +13160,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 2725,
-            "peso": 1306.92
+            "chapas": 2815,
+            "peso": 1364.13
           },
           {
             "papel": "P70D",
@@ -13192,20 +13192,20 @@
           },
           {
             "cliente": "PCBOX EMBALAGENS",
-            "peso": 1223.75,
-            "chapas": 1925
+            "peso": 1280.96,
+            "chapas": 2015
           }
         ]
       },
       "total": {
-        "peso": 7732.46,
-        "chapas": 20265,
+        "peso": 7789.67,
+        "chapas": 20355,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 7310,
-            "peso": 2243.77
+            "chapas": 7400,
+            "peso": 2300.98
           },
           {
             "papel": "P50B",
@@ -13266,8 +13266,8 @@
           },
           {
             "cliente": "PCBOX EMBALAGENS",
-            "peso": 1223.75,
-            "chapas": 1925
+            "peso": 1280.96,
+            "chapas": 2015
           }
         ]
       }
