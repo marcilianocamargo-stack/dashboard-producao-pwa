@@ -13301,6 +13301,47 @@
           }
         ]
       }
+    },
+    "2026-12-02": {
+      "data": "2026-12-02",
+      "dia": {
+        "peso": 192.67,
+        "chapas": 445,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 445,
+            "peso": 192.67
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 192.67,
+            "chapas": 445
+          }
+        ]
+      },
+      "total": {
+        "peso": 192.67,
+        "chapas": 445,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 445,
+            "peso": 192.67
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 192.67,
+            "chapas": 445
+          }
+        ]
+      }
     }
   }
 }
