@@ -13305,40 +13305,40 @@
     "2026-12-02": {
       "data": "2026-12-02",
       "dia": {
-        "peso": 233.62,
-        "chapas": 585,
+        "peso": 363.51,
+        "chapas": 885,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 585,
-            "peso": 233.62
+            "chapas": 885,
+            "peso": 363.51
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 233.62,
-            "chapas": 585
+            "peso": 363.51,
+            "chapas": 885
           }
         ]
       },
       "total": {
-        "peso": 233.62,
-        "chapas": 585,
+        "peso": 363.51,
+        "chapas": 885,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 585,
-            "peso": 233.62
+            "chapas": 885,
+            "peso": 363.51
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 233.62,
-            "chapas": 585
+            "peso": 363.51,
+            "chapas": 885
           }
         ]
       }
