@@ -13305,8 +13305,8 @@
     "2026-12-02": {
       "data": "2026-12-02",
       "dia": {
-        "peso": 1414.28,
-        "chapas": 2875,
+        "peso": 1557.2,
+        "chapas": 3195,
         "velocidade": 0,
         "papeis": [
           {
@@ -13318,13 +13318,18 @@
             "papel": "P50D",
             "chapas": 1990,
             "peso": 1050.77
+          },
+          {
+            "papel": "P35B",
+            "chapas": 320,
+            "peso": 142.92
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 363.51,
-            "chapas": 885
+            "peso": 506.43,
+            "chapas": 1205
           },
           {
             "cliente": "ABAPEL EMBALAGENS",
@@ -13339,8 +13344,8 @@
         ]
       },
       "total": {
-        "peso": 1414.28,
-        "chapas": 2875,
+        "peso": 1557.2,
+        "chapas": 3195,
         "velocidade": 0,
         "papeis": [
           {
@@ -13352,13 +13357,18 @@
             "papel": "P50D",
             "chapas": 1990,
             "peso": 1050.77
+          },
+          {
+            "papel": "P35B",
+            "chapas": 320,
+            "peso": 142.92
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 363.51,
-            "chapas": 885
+            "peso": 506.43,
+            "chapas": 1205
           },
           {
             "cliente": "ABAPEL EMBALAGENS",
