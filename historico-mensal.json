@@ -13450,8 +13450,8 @@
     "2026-12-03": {
       "data": "2026-12-03",
       "dia": {
-        "peso": 1606.07,
-        "chapas": 5423,
+        "peso": 2203.17,
+        "chapas": 6423,
         "velocidade": 0,
         "papeis": [
           {
@@ -13461,15 +13461,15 @@
           },
           {
             "papel": "P70C",
-            "chapas": 1000,
-            "peso": 597.1
+            "chapas": 2000,
+            "peso": 1194.2
           }
         ],
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 867.05,
-            "chapas": 3885
+            "peso": 1464.15,
+            "chapas": 4885
           },
           {
             "cliente": "CARPEL",
@@ -13484,8 +13484,8 @@
         ]
       },
       "total": {
-        "peso": 1606.07,
-        "chapas": 5423,
+        "peso": 2203.17,
+        "chapas": 6423,
         "velocidade": 0,
         "papeis": [
           {
@@ -13495,15 +13495,15 @@
           },
           {
             "papel": "P70C",
-            "chapas": 1000,
-            "peso": 597.1
+            "chapas": 2000,
+            "peso": 1194.2
           }
         ],
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 867.05,
-            "chapas": 3885
+            "peso": 1464.15,
+            "chapas": 4885
           },
           {
             "cliente": "CARPEL",
