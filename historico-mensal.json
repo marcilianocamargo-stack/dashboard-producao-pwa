@@ -13446,6 +13446,47 @@
           }
         ]
       }
+    },
+    "2026-12-03": {
+      "data": "2026-12-03",
+      "dia": {
+        "peso": 81.03,
+        "chapas": 440,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 440,
+            "peso": 81.03
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "HARMONY EMBALAGENS",
+            "peso": 81.03,
+            "chapas": 440
+          }
+        ]
+      },
+      "total": {
+        "peso": 81.03,
+        "chapas": 440,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 440,
+            "peso": 81.03
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "HARMONY EMBALAGENS",
+            "peso": 81.03,
+            "chapas": 440
+          }
+        ]
+      }
     }
   }
 }
