@@ -13560,8 +13560,8 @@
     "2026-12-04": {
       "data": "2026-12-04",
       "dia": {
-        "peso": 2451.6,
-        "chapas": 8249,
+        "peso": 2747.87,
+        "chapas": 9009,
         "velocidade": 0,
         "papeis": [
           {
@@ -13576,8 +13576,8 @@
           },
           {
             "papel": "P35B",
-            "chapas": 2544,
-            "peso": 1069.22
+            "chapas": 3304,
+            "peso": 1365.49
           }
         ],
         "clientes": [
@@ -13588,14 +13588,14 @@
           },
           {
             "cliente": "CARPEL",
-            "peso": 1409.92,
-            "chapas": 3559
+            "peso": 1706.19,
+            "chapas": 4319
           }
         ]
       },
       "total": {
-        "peso": 2451.6,
-        "chapas": 8249,
+        "peso": 2747.87,
+        "chapas": 9009,
         "velocidade": 0,
         "papeis": [
           {
@@ -13610,8 +13610,8 @@
           },
           {
             "papel": "P35B",
-            "chapas": 2544,
-            "peso": 1069.22
+            "chapas": 3304,
+            "peso": 1365.49
           }
         ],
         "clientes": [
@@ -13622,8 +13622,8 @@
           },
           {
             "cliente": "CARPEL",
-            "peso": 1409.92,
-            "chapas": 3559
+            "peso": 1706.19,
+            "chapas": 4319
           }
         ]
       }
