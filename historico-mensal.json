@@ -13556,6 +13556,47 @@
           }
         ]
       }
+    },
+    "2026-12-04": {
+      "data": "2026-12-04",
+      "dia": {
+        "peso": 169.91,
+        "chapas": 765,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P45B",
+            "chapas": 765,
+            "peso": 169.91
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "RM EMBALAGENS",
+            "peso": 169.91,
+            "chapas": 765
+          }
+        ]
+      },
+      "total": {
+        "peso": 169.91,
+        "chapas": 765,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P45B",
+            "chapas": 765,
+            "peso": 169.91
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "RM EMBALAGENS",
+            "peso": 169.91,
+            "chapas": 765
+          }
+        ]
+      }
     }
   }
 }
