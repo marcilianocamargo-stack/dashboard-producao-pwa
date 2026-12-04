@@ -13560,8 +13560,8 @@
     "2026-12-04": {
       "data": "2026-12-04",
       "dia": {
-        "peso": 4387.11,
-        "chapas": 19964,
+        "peso": 4543.7,
+        "chapas": 21114,
         "velocidade": 0,
         "papeis": [
           {
@@ -13571,8 +13571,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 10710,
-            "peso": 1424.03
+            "chapas": 11860,
+            "peso": 1580.62
           },
           {
             "papel": "P35B",
@@ -13598,14 +13598,14 @@
           },
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 495.42,
-            "chapas": 5230
+            "peso": 652.01,
+            "chapas": 6380
           }
         ]
       },
       "total": {
-        "peso": 4387.11,
-        "chapas": 19964,
+        "peso": 4543.7,
+        "chapas": 21114,
         "velocidade": 0,
         "papeis": [
           {
@@ -13615,8 +13615,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 10710,
-            "peso": 1424.03
+            "chapas": 11860,
+            "peso": 1580.62
           },
           {
             "papel": "P35B",
@@ -13642,8 +13642,8 @@
           },
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 495.42,
-            "chapas": 5230
+            "peso": 652.01,
+            "chapas": 6380
           }
         ]
       }
