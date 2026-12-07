@@ -13685,8 +13685,8 @@
     "2026-12-07": {
       "data": "2026-12-07",
       "dia": {
-        "peso": 813.66,
-        "chapas": 826,
+        "peso": 922.63,
+        "chapas": 931,
         "velocidade": 0,
         "papeis": [
           {
@@ -13701,8 +13701,8 @@
           },
           {
             "papel": "P55D",
-            "chapas": 456,
-            "peso": 473.24
+            "chapas": 561,
+            "peso": 582.21
           }
         ],
         "clientes": [
@@ -13718,14 +13718,14 @@
           },
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 473.24,
-            "chapas": 456
+            "peso": 582.21,
+            "chapas": 561
           }
         ]
       },
       "total": {
-        "peso": 813.66,
-        "chapas": 826,
+        "peso": 922.63,
+        "chapas": 931,
         "velocidade": 0,
         "papeis": [
           {
@@ -13740,8 +13740,8 @@
           },
           {
             "papel": "P55D",
-            "chapas": 456,
-            "peso": 473.24
+            "chapas": 561,
+            "peso": 582.21
           }
         ],
         "clientes": [
@@ -13757,8 +13757,8 @@
           },
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 473.24,
-            "chapas": 456
+            "peso": 582.21,
+            "chapas": 561
           }
         ]
       }
