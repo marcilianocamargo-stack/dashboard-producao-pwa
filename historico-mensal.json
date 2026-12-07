@@ -13723,9 +13723,28 @@
           }
         ]
       },
+      "noite": {
+        "peso": 228.34,
+        "chapas": 175,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P55D",
+            "chapas": 175,
+            "peso": 228.34
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 228.34,
+            "chapas": 175
+          }
+        ]
+      },
       "total": {
-        "peso": 1627.24,
-        "chapas": 1471,
+        "peso": 1855.58,
+        "chapas": 1646,
         "velocidade": 0,
         "papeis": [
           {
@@ -13740,8 +13759,8 @@
           },
           {
             "papel": "P55D",
-            "chapas": 1101,
-            "peso": 1286.82
+            "chapas": 1276,
+            "peso": 1515.16
           }
         ],
         "clientes": [
@@ -13757,8 +13776,8 @@
           },
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 1286.82,
-            "chapas": 1101
+            "peso": 1515.16,
+            "chapas": 1276
           }
         ]
       }
