@@ -13851,6 +13851,47 @@
           }
         ]
       }
+    },
+    "2026-12-08": {
+      "data": "2026-12-08",
+      "dia": {
+        "peso": 136.23,
+        "chapas": 1150,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 1150,
+            "peso": 136.23
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 136.23,
+            "chapas": 1150
+          }
+        ]
+      },
+      "total": {
+        "peso": 136.23,
+        "chapas": 1150,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 1150,
+            "peso": 136.23
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 136.23,
+            "chapas": 1150
+          }
+        ]
+      }
     }
   }
 }
