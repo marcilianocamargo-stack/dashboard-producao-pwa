@@ -14150,8 +14150,8 @@
     "2026-12-10": {
       "data": "2026-12-10",
       "dia": {
-        "peso": 3196.3,
-        "chapas": 16125,
+        "peso": 3273.16,
+        "chapas": 16265,
         "velocidade": 0,
         "papeis": [
           {
@@ -14176,8 +14176,8 @@
           },
           {
             "papel": "P45B",
-            "chapas": 100,
-            "peso": 58.27
+            "chapas": 240,
+            "peso": 135.13
           }
         ],
         "clientes": [
@@ -14198,14 +14198,14 @@
           },
           {
             "cliente": "SEPAC",
-            "peso": 58.27,
-            "chapas": 100
+            "peso": 135.13,
+            "chapas": 240
           }
         ]
       },
       "total": {
-        "peso": 3196.3,
-        "chapas": 16125,
+        "peso": 3273.16,
+        "chapas": 16265,
         "velocidade": 0,
         "papeis": [
           {
@@ -14230,8 +14230,8 @@
           },
           {
             "papel": "P45B",
-            "chapas": 100,
-            "peso": 58.27
+            "chapas": 240,
+            "peso": 135.13
           }
         ],
         "clientes": [
@@ -14252,8 +14252,8 @@
           },
           {
             "cliente": "SEPAC",
-            "peso": 58.27,
-            "chapas": 100
+            "peso": 135.13,
+            "chapas": 240
           }
         ]
       }
