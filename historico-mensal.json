@@ -14150,14 +14150,14 @@
     "2026-12-10": {
       "data": "2026-12-10",
       "dia": {
-        "peso": 3459.31,
-        "chapas": 15140,
+        "peso": 3640.59,
+        "chapas": 15780,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 5040,
-            "peso": 827.56
+            "chapas": 5680,
+            "peso": 1008.84
           },
           {
             "papel": "PW40B",
@@ -14208,20 +14208,20 @@
           },
           {
             "cliente": "RM EMBALAGENS",
-            "peso": 641.09,
-            "chapas": 1110
+            "peso": 822.37,
+            "chapas": 1750
           }
         ]
       },
       "total": {
-        "peso": 3459.31,
-        "chapas": 15140,
+        "peso": 3640.59,
+        "chapas": 15780,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 5040,
-            "peso": 827.56
+            "chapas": 5680,
+            "peso": 1008.84
           },
           {
             "papel": "PW40B",
@@ -14272,8 +14272,8 @@
           },
           {
             "cliente": "RM EMBALAGENS",
-            "peso": 641.09,
-            "chapas": 1110
+            "peso": 822.37,
+            "chapas": 1750
           }
         ]
       }
