@@ -14151,7 +14151,7 @@
       "data": "2026-12-10",
       "dia": {
         "peso": 1576.3,
-        "chapas": 9601,
+        "chapas": 9602,
         "velocidade": 0,
         "papeis": [
           {
@@ -14161,7 +14161,7 @@
           },
           {
             "papel": "—",
-            "chapas": 1,
+            "chapas": 2,
             "peso": 0.0
           }
         ],
@@ -14174,13 +14174,13 @@
           {
             "cliente": "TESTE SISTEMA",
             "peso": 0.0,
-            "chapas": 1
+            "chapas": 2
           }
         ]
       },
       "total": {
         "peso": 1576.3,
-        "chapas": 9601,
+        "chapas": 9602,
         "velocidade": 0,
         "papeis": [
           {
@@ -14190,7 +14190,7 @@
           },
           {
             "papel": "—",
-            "chapas": 1,
+            "chapas": 2,
             "peso": 0.0
           }
         ],
@@ -14203,7 +14203,7 @@
           {
             "cliente": "TESTE SISTEMA",
             "peso": 0.0,
-            "chapas": 1
+            "chapas": 2
           }
         ]
       }
