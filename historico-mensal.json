@@ -14151,18 +14151,13 @@
       "data": "2026-12-10",
       "dia": {
         "peso": 1576.3,
-        "chapas": 9602,
+        "chapas": 9600,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
             "chapas": 9600,
             "peso": 1576.3
-          },
-          {
-            "papel": "—",
-            "chapas": 2,
-            "peso": 0.0
           }
         ],
         "clientes": [
@@ -14170,28 +14165,18 @@
             "cliente": "DR EMBALAGENS",
             "peso": 1576.3,
             "chapas": 9600
-          },
-          {
-            "cliente": "TESTE SISTEMA",
-            "peso": 0.0,
-            "chapas": 2
           }
         ]
       },
       "total": {
         "peso": 1576.3,
-        "chapas": 9602,
+        "chapas": 9600,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
             "chapas": 9600,
             "peso": 1576.3
-          },
-          {
-            "papel": "—",
-            "chapas": 2,
-            "peso": 0.0
           }
         ],
         "clientes": [
@@ -14199,11 +14184,6 @@
             "cliente": "DR EMBALAGENS",
             "peso": 1576.3,
             "chapas": 9600
-          },
-          {
-            "cliente": "TESTE SISTEMA",
-            "peso": 0.0,
-            "chapas": 2
           }
         ]
       }
