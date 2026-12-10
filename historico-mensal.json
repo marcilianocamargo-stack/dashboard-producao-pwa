@@ -14150,40 +14150,40 @@
     "2026-12-10": {
       "data": "2026-12-10",
       "dia": {
-        "peso": 873.53,
-        "chapas": 5320,
+        "peso": 998.32,
+        "chapas": 6080,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 5320,
-            "peso": 873.53
+            "chapas": 6080,
+            "peso": 998.32
           }
         ],
         "clientes": [
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 873.53,
-            "chapas": 5320
+            "peso": 998.32,
+            "chapas": 6080
           }
         ]
       },
       "total": {
-        "peso": 873.53,
-        "chapas": 5320,
+        "peso": 998.32,
+        "chapas": 6080,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 5320,
-            "peso": 873.53
+            "chapas": 6080,
+            "peso": 998.32
           }
         ],
         "clientes": [
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 873.53,
-            "chapas": 5320
+            "peso": 998.32,
+            "chapas": 6080
           }
         ]
       }
