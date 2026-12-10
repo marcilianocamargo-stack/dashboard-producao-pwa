@@ -14150,8 +14150,8 @@
     "2026-12-10": {
       "data": "2026-12-10",
       "dia": {
-        "peso": 2247.35,
-        "chapas": 13440,
+        "peso": 2442.63,
+        "chapas": 14200,
         "velocidade": 0,
         "papeis": [
           {
@@ -14166,8 +14166,8 @@
           },
           {
             "papel": "P40B",
-            "chapas": 760,
-            "peso": 195.28
+            "chapas": 1520,
+            "peso": 390.56
           }
         ],
         "clientes": [
@@ -14178,14 +14178,14 @@
           },
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 195.28,
-            "chapas": 760
+            "peso": 390.56,
+            "chapas": 1520
           }
         ]
       },
       "total": {
-        "peso": 2247.35,
-        "chapas": 13440,
+        "peso": 2442.63,
+        "chapas": 14200,
         "velocidade": 0,
         "papeis": [
           {
@@ -14200,8 +14200,8 @@
           },
           {
             "papel": "P40B",
-            "chapas": 760,
-            "peso": 195.28
+            "chapas": 1520,
+            "peso": 390.56
           }
         ],
         "clientes": [
@@ -14212,8 +14212,8 @@
           },
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 195.28,
-            "chapas": 760
+            "peso": 390.56,
+            "chapas": 1520
           }
         ]
       }
