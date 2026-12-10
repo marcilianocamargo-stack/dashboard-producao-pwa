@@ -14034,8 +14034,8 @@
         ]
       },
       "noite": {
-        "peso": 7748.28,
-        "chapas": 15300,
+        "peso": 7875.54,
+        "chapas": 16075,
         "velocidade": 0,
         "papeis": [
           {
@@ -14055,8 +14055,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 10075,
-            "peso": 1654.38
+            "chapas": 10850,
+            "peso": 1781.64
           }
         ],
         "clientes": [
@@ -14077,14 +14077,14 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 1654.38,
-            "chapas": 10075
+            "peso": 1781.64,
+            "chapas": 10850
           }
         ]
       },
       "total": {
-        "peso": 15698.35,
-        "chapas": 30505,
+        "peso": 15825.61,
+        "chapas": 31280,
         "velocidade": 0,
         "papeis": [
           {
@@ -14109,8 +14109,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 10075,
-            "peso": 1654.38
+            "chapas": 10850,
+            "peso": 1781.64
           }
         ],
         "clientes": [
@@ -14141,8 +14141,8 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 1654.38,
-            "chapas": 10075
+            "peso": 1781.64,
+            "chapas": 10850
           }
         ]
       }
