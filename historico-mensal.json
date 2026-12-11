@@ -14336,6 +14336,47 @@
           }
         ]
       }
+    },
+    "2026-12-11": {
+      "data": "2026-12-11",
+      "dia": {
+        "peso": 145.96,
+        "chapas": 192,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P50D",
+            "chapas": 192,
+            "peso": 145.96
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "ABAPEL EMBALAGENS",
+            "peso": 145.96,
+            "chapas": 192
+          }
+        ]
+      },
+      "total": {
+        "peso": 145.96,
+        "chapas": 192,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P50D",
+            "chapas": 192,
+            "peso": 145.96
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "ABAPEL EMBALAGENS",
+            "peso": 145.96,
+            "chapas": 192
+          }
+        ]
+      }
     }
   }
 }
