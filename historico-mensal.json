@@ -14340,40 +14340,40 @@
     "2026-12-11": {
       "data": "2026-12-11",
       "dia": {
-        "peso": 145.96,
-        "chapas": 192,
+        "peso": 294.2,
+        "chapas": 387,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 192,
-            "peso": 145.96
+            "chapas": 387,
+            "peso": 294.2
           }
         ],
         "clientes": [
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 145.96,
-            "chapas": 192
+            "peso": 294.2,
+            "chapas": 387
           }
         ]
       },
       "total": {
-        "peso": 145.96,
-        "chapas": 192,
+        "peso": 294.2,
+        "chapas": 387,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 192,
-            "peso": 145.96
+            "chapas": 387,
+            "peso": 294.2
           }
         ],
         "clientes": [
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 145.96,
-            "chapas": 192
+            "peso": 294.2,
+            "chapas": 387
           }
         ]
       }
