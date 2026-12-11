@@ -14340,8 +14340,8 @@
     "2026-12-11": {
       "data": "2026-12-11",
       "dia": {
-        "peso": 3353.92,
-        "chapas": 9697,
+        "peso": 3180.62,
+        "chapas": 8937,
         "velocidade": 0,
         "papeis": [
           {
@@ -14361,8 +14361,8 @@
           },
           {
             "papel": "P60B",
-            "chapas": 2280,
-            "peso": 519.9
+            "chapas": 1520,
+            "peso": 346.6
           }
         ],
         "clientes": [
@@ -14373,8 +14373,8 @@
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
-            "peso": 856.78,
-            "chapas": 2790
+            "peso": 683.48,
+            "chapas": 2030
           },
           {
             "cliente": "RM EMBALAGENS",
@@ -14384,8 +14384,8 @@
         ]
       },
       "total": {
-        "peso": 3353.92,
-        "chapas": 9697,
+        "peso": 3180.62,
+        "chapas": 8937,
         "velocidade": 0,
         "papeis": [
           {
@@ -14405,8 +14405,8 @@
           },
           {
             "papel": "P60B",
-            "chapas": 2280,
-            "peso": 519.9
+            "chapas": 1520,
+            "peso": 346.6
           }
         ],
         "clientes": [
@@ -14417,8 +14417,8 @@
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
-            "peso": 856.78,
-            "chapas": 2790
+            "peso": 683.48,
+            "chapas": 2030
           },
           {
             "cliente": "RM EMBALAGENS",
