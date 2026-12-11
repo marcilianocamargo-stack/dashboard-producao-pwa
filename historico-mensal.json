@@ -14224,8 +14224,8 @@
         ]
       },
       "noite": {
-        "peso": 3863.7,
-        "chapas": 8930,
+        "peso": 4055.71,
+        "chapas": 10075,
         "velocidade": 0,
         "papeis": [
           {
@@ -14240,8 +14240,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 6255,
-            "peso": 1499.31
+            "chapas": 7400,
+            "peso": 1691.32
           }
         ],
         "clientes": [
@@ -14257,14 +14257,14 @@
           },
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 390.72,
-            "chapas": 2330
+            "peso": 582.73,
+            "chapas": 3475
           }
         ]
       },
       "total": {
-        "peso": 9491.53,
-        "chapas": 28660,
+        "peso": 9683.54,
+        "chapas": 29805,
         "velocidade": 0,
         "papeis": [
           {
@@ -14284,8 +14284,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 9925,
-            "peso": 2365.17
+            "chapas": 11070,
+            "peso": 2557.18
           },
           {
             "papel": "P45B",
@@ -14316,8 +14316,8 @@
           },
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 1256.58,
-            "chapas": 6000
+            "peso": 1448.59,
+            "chapas": 7145
           },
           {
             "cliente": "SEPAC",
