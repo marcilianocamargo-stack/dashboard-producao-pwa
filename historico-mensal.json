@@ -14340,14 +14340,14 @@
     "2026-12-11": {
       "data": "2026-12-11",
       "dia": {
-        "peso": 631.08,
-        "chapas": 897,
+        "peso": 738.6,
+        "chapas": 1077,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 387,
-            "peso": 294.2
+            "chapas": 567,
+            "peso": 401.72
           },
           {
             "papel": "P70D",
@@ -14358,8 +14358,8 @@
         "clientes": [
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 294.2,
-            "chapas": 387
+            "peso": 401.72,
+            "chapas": 567
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
@@ -14369,14 +14369,14 @@
         ]
       },
       "total": {
-        "peso": 631.08,
-        "chapas": 897,
+        "peso": 738.6,
+        "chapas": 1077,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50D",
-            "chapas": 387,
-            "peso": 294.2
+            "chapas": 567,
+            "peso": 401.72
           },
           {
             "papel": "P70D",
@@ -14387,8 +14387,8 @@
         "clientes": [
           {
             "cliente": "ABAPEL EMBALAGENS",
-            "peso": 294.2,
-            "chapas": 387
+            "peso": 401.72,
+            "chapas": 567
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
