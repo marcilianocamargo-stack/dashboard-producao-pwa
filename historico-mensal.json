@@ -14513,15 +14513,39 @@
           }
         ]
       },
+      "noite": {
+        "peso": 246.98,
+        "chapas": 1245,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 1245,
+            "peso": 246.98
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 246.98,
+            "chapas": 1245
+          }
+        ]
+      },
       "total": {
-        "peso": 1089.97,
-        "chapas": 5075,
+        "peso": 1336.95,
+        "chapas": 6320,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P40B",
             "chapas": 5075,
             "peso": 1089.97
+          },
+          {
+            "papel": "P25B",
+            "chapas": 1245,
+            "peso": 246.98
           }
         ],
         "clientes": [
@@ -14529,6 +14553,11 @@
             "cliente": "SÃO MIGUEL",
             "peso": 1089.97,
             "chapas": 5075
+          },
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 246.98,
+            "chapas": 1245
           }
         ]
       }
