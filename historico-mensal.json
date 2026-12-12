@@ -14495,40 +14495,40 @@
     "2026-12-12": {
       "data": "2026-12-12",
       "dia": {
-        "peso": 500.42,
-        "chapas": 2330,
+        "peso": 250.21,
+        "chapas": 1165,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P40B",
-            "chapas": 2330,
-            "peso": 500.42
+            "chapas": 1165,
+            "peso": 250.21
           }
         ],
         "clientes": [
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 500.42,
-            "chapas": 2330
+            "peso": 250.21,
+            "chapas": 1165
           }
         ]
       },
       "total": {
-        "peso": 500.42,
-        "chapas": 2330,
+        "peso": 250.21,
+        "chapas": 1165,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P40B",
-            "chapas": 2330,
-            "peso": 500.42
+            "chapas": 1165,
+            "peso": 250.21
           }
         ],
         "clientes": [
           {
             "cliente": "SÃO MIGUEL",
-            "peso": 500.42,
-            "chapas": 2330
+            "peso": 250.21,
+            "chapas": 1165
           }
         ]
       }
