@@ -14603,9 +14603,28 @@
           }
         ]
       },
+      "noite": {
+        "peso": 326.03,
+        "chapas": 230,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P50D",
+            "chapas": 230,
+            "peso": 326.03
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "IPE EMBALAGENS",
+            "peso": 326.03,
+            "chapas": 230
+          }
+        ]
+      },
       "total": {
-        "peso": 7242.25,
-        "chapas": 6506,
+        "peso": 7568.28,
+        "chapas": 6736,
         "velocidade": 0,
         "papeis": [
           {
@@ -14615,15 +14634,15 @@
           },
           {
             "papel": "P50D",
-            "chapas": 4591,
-            "peso": 6398.53
+            "chapas": 4821,
+            "peso": 6724.56
           }
         ],
         "clientes": [
           {
             "cliente": "IPE EMBALAGENS",
-            "peso": 1173.69,
-            "chapas": 1961
+            "peso": 1499.72,
+            "chapas": 2191
           },
           {
             "cliente": "PCBOX EMBALAGENS",
