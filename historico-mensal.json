@@ -14575,8 +14575,8 @@
     "2026-12-14": {
       "data": "2026-12-14",
       "dia": {
-        "peso": 4840.79,
-        "chapas": 4075,
+        "peso": 4883.78,
+        "chapas": 4105,
         "velocidade": 0,
         "papeis": [
           {
@@ -14586,8 +14586,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 3000,
-            "peso": 4299.49
+            "chapas": 3030,
+            "peso": 4342.48
           }
         ],
         "clientes": [
@@ -14598,14 +14598,14 @@
           },
           {
             "cliente": "PCBOX EMBALAGENS",
-            "peso": 4621.06,
-            "chapas": 3535
+            "peso": 4664.05,
+            "chapas": 3565
           }
         ]
       },
       "total": {
-        "peso": 4840.79,
-        "chapas": 4075,
+        "peso": 4883.78,
+        "chapas": 4105,
         "velocidade": 0,
         "papeis": [
           {
@@ -14615,8 +14615,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 3000,
-            "peso": 4299.49
+            "chapas": 3030,
+            "peso": 4342.48
           }
         ],
         "clientes": [
@@ -14627,8 +14627,8 @@
           },
           {
             "cliente": "PCBOX EMBALAGENS",
-            "peso": 4621.06,
-            "chapas": 3535
+            "peso": 4664.05,
+            "chapas": 3565
           }
         ]
       }
