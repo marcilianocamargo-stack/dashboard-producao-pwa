@@ -14695,40 +14695,40 @@
     "2026-12-15": {
       "data": "2026-12-15",
       "dia": {
-        "peso": 865.92,
-        "chapas": 1200,
+        "peso": 1082.4,
+        "chapas": 1500,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P55D",
-            "chapas": 1200,
-            "peso": 865.92
+            "chapas": 1500,
+            "peso": 1082.4
           }
         ],
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 865.92,
-            "chapas": 1200
+            "peso": 1082.4,
+            "chapas": 1500
           }
         ]
       },
       "total": {
-        "peso": 865.92,
-        "chapas": 1200,
+        "peso": 1082.4,
+        "chapas": 1500,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P55D",
-            "chapas": 1200,
-            "peso": 865.92
+            "chapas": 1500,
+            "peso": 1082.4
           }
         ],
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 865.92,
-            "chapas": 1200
+            "peso": 1082.4,
+            "chapas": 1500
           }
         ]
       }
