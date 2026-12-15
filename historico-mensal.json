@@ -14695,8 +14695,8 @@
     "2026-12-15": {
       "data": "2026-12-15",
       "dia": {
-        "peso": 5248.08,
-        "chapas": 16660,
+        "peso": 5615.65,
+        "chapas": 16960,
         "velocidade": 0,
         "papeis": [
           {
@@ -14723,6 +14723,11 @@
             "papel": "P70D",
             "chapas": 1610,
             "peso": 1209.97
+          },
+          {
+            "papel": "P70C",
+            "chapas": 300,
+            "peso": 367.57
           }
         ],
         "clientes": [
@@ -14740,12 +14745,17 @@
             "cliente": "ABAPEL EMBALAGENS",
             "peso": 708.57,
             "chapas": 6980
+          },
+          {
+            "cliente": "STAR VALE CARTONAGEM",
+            "peso": 367.57,
+            "chapas": 300
           }
         ]
       },
       "total": {
-        "peso": 5248.08,
-        "chapas": 16660,
+        "peso": 5615.65,
+        "chapas": 16960,
         "velocidade": 0,
         "papeis": [
           {
@@ -14772,6 +14782,11 @@
             "papel": "P70D",
             "chapas": 1610,
             "peso": 1209.97
+          },
+          {
+            "papel": "P70C",
+            "chapas": 300,
+            "peso": 367.57
           }
         ],
         "clientes": [
@@ -14789,6 +14804,11 @@
             "cliente": "ABAPEL EMBALAGENS",
             "peso": 708.57,
             "chapas": 6980
+          },
+          {
+            "cliente": "STAR VALE CARTONAGEM",
+            "peso": 367.57,
+            "chapas": 300
           }
         ]
       }
