@@ -14890,8 +14890,8 @@
     "2026-12-16": {
       "data": "2026-12-16",
       "dia": {
-        "peso": 7291.13,
-        "chapas": 41720,
+        "peso": 7400.04,
+        "chapas": 42910,
         "velocidade": 0,
         "papeis": [
           {
@@ -14906,8 +14906,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 5530,
-            "peso": 890.38
+            "chapas": 6720,
+            "peso": 999.29
           },
           {
             "papel": "P40B",
@@ -14953,14 +14953,14 @@
           },
           {
             "cliente": "CARTOMIL EMBALAGENS",
-            "peso": 522.74,
-            "chapas": 4130
+            "peso": 631.65,
+            "chapas": 5320
           }
         ]
       },
       "total": {
-        "peso": 7291.13,
-        "chapas": 41720,
+        "peso": 7400.04,
+        "chapas": 42910,
         "velocidade": 0,
         "papeis": [
           {
@@ -14975,8 +14975,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 5530,
-            "peso": 890.38
+            "chapas": 6720,
+            "peso": 999.29
           },
           {
             "papel": "P40B",
@@ -15022,8 +15022,8 @@
           },
           {
             "cliente": "CARTOMIL EMBALAGENS",
-            "peso": 522.74,
-            "chapas": 4130
+            "peso": 631.65,
+            "chapas": 5320
           }
         ]
       }
