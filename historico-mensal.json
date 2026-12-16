@@ -14890,40 +14890,40 @@
     "2026-12-16": {
       "data": "2026-12-16",
       "dia": {
-        "peso": 219.2,
-        "chapas": 335,
+        "peso": 438.4,
+        "chapas": 670,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P45B",
-            "chapas": 335,
-            "peso": 219.2
+            "chapas": 670,
+            "peso": 438.4
           }
         ],
         "clientes": [
           {
             "cliente": "STAR VALE CARTONAGEM",
-            "peso": 219.2,
-            "chapas": 335
+            "peso": 438.4,
+            "chapas": 670
           }
         ]
       },
       "total": {
-        "peso": 219.2,
-        "chapas": 335,
+        "peso": 438.4,
+        "chapas": 670,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P45B",
-            "chapas": 335,
-            "peso": 219.2
+            "chapas": 670,
+            "peso": 438.4
           }
         ],
         "clientes": [
           {
             "cliente": "STAR VALE CARTONAGEM",
-            "peso": 219.2,
-            "chapas": 335
+            "peso": 438.4,
+            "chapas": 670
           }
         ]
       }
