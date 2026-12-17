@@ -15115,8 +15115,8 @@
     "2026-12-17": {
       "data": "2026-12-17",
       "dia": {
-        "peso": 1191.41,
-        "chapas": 5770,
+        "peso": 1334.65,
+        "chapas": 6535,
         "velocidade": 0,
         "papeis": [
           {
@@ -15126,8 +15126,8 @@
           },
           {
             "papel": "PW40BSIZE",
-            "chapas": 1700,
-            "peso": 335.21
+            "chapas": 2465,
+            "peso": 478.45
           },
           {
             "papel": "P25B",
@@ -15138,8 +15138,8 @@
         "clientes": [
           {
             "cliente": "RR STELLA",
-            "peso": 1029.03,
-            "chapas": 5030
+            "peso": 1172.27,
+            "chapas": 5795
           },
           {
             "cliente": "HARMONY EMBALAGENS",
@@ -15149,8 +15149,8 @@
         ]
       },
       "total": {
-        "peso": 1191.41,
-        "chapas": 5770,
+        "peso": 1334.65,
+        "chapas": 6535,
         "velocidade": 0,
         "papeis": [
           {
@@ -15160,8 +15160,8 @@
           },
           {
             "papel": "PW40BSIZE",
-            "chapas": 1700,
-            "peso": 335.21
+            "chapas": 2465,
+            "peso": 478.45
           },
           {
             "papel": "P25B",
@@ -15172,8 +15172,8 @@
         "clientes": [
           {
             "cliente": "RR STELLA",
-            "peso": 1029.03,
-            "chapas": 5030
+            "peso": 1172.27,
+            "chapas": 5795
           },
           {
             "cliente": "HARMONY EMBALAGENS",
