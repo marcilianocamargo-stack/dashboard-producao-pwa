@@ -14960,7 +14960,7 @@
       },
       "noite": {
         "peso": 5480.38,
-        "chapas": 37385,
+        "chapas": 38205,
         "velocidade": 0,
         "papeis": [
           {
@@ -14990,7 +14990,7 @@
           },
           {
             "papel": "PW50BSIZE",
-            "chapas": 9300,
+            "chapas": 10120,
             "peso": 0.0
           }
         ],
@@ -15018,13 +15018,13 @@
           {
             "cliente": "RR STELLA",
             "peso": 0.0,
-            "chapas": 9300
+            "chapas": 10120
           }
         ]
       },
       "total": {
         "peso": 13018.0,
-        "chapas": 81485,
+        "chapas": 82305,
         "velocidade": 0,
         "papeis": [
           {
@@ -15064,7 +15064,7 @@
           },
           {
             "papel": "PW50BSIZE",
-            "chapas": 9300,
+            "chapas": 10120,
             "peso": 0.0
           }
         ],
@@ -15107,7 +15107,7 @@
           {
             "cliente": "RR STELLA",
             "peso": 0.0,
-            "chapas": 9300
+            "chapas": 10120
           }
         ]
       }
