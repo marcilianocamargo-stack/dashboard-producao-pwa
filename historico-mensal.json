@@ -15115,8 +15115,8 @@
     "2026-12-17": {
       "data": "2026-12-17",
       "dia": {
-        "peso": 2976.26,
-        "chapas": 14825,
+        "peso": 3228.11,
+        "chapas": 15975,
         "velocidade": 0,
         "papeis": [
           {
@@ -15133,6 +15133,11 @@
             "papel": "P25B",
             "chapas": 1705,
             "peso": 514.79
+          },
+          {
+            "papel": "PW40B",
+            "chapas": 1150,
+            "peso": 251.85
           }
         ],
         "clientes": [
@@ -15150,12 +15155,17 @@
             "cliente": "CARPEL",
             "peso": 352.41,
             "chapas": 965
+          },
+          {
+            "cliente": "TOLECAIXAS",
+            "peso": 251.85,
+            "chapas": 1150
           }
         ]
       },
       "total": {
-        "peso": 2976.26,
-        "chapas": 14825,
+        "peso": 3228.11,
+        "chapas": 15975,
         "velocidade": 0,
         "papeis": [
           {
@@ -15172,6 +15182,11 @@
             "papel": "P25B",
             "chapas": 1705,
             "peso": 514.79
+          },
+          {
+            "papel": "PW40B",
+            "chapas": 1150,
+            "peso": 251.85
           }
         ],
         "clientes": [
@@ -15189,6 +15204,11 @@
             "cliente": "CARPEL",
             "peso": 352.41,
             "chapas": 965
+          },
+          {
+            "cliente": "TOLECAIXAS",
+            "peso": 251.85,
+            "chapas": 1150
           }
         ]
       }
