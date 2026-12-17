@@ -15115,8 +15115,8 @@
     "2026-12-17": {
       "data": "2026-12-17",
       "dia": {
-        "peso": 3541.9,
-        "chapas": 17625,
+        "peso": 3618.71,
+        "chapas": 18245,
         "velocidade": 0,
         "papeis": [
           {
@@ -15131,8 +15131,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 2205,
-            "peso": 576.73
+            "chapas": 2825,
+            "peso": 653.54
           },
           {
             "papel": "PW40B",
@@ -15163,14 +15163,14 @@
           },
           {
             "cliente": "VÔ CHICO",
-            "peso": 61.94,
-            "chapas": 500
+            "peso": 138.75,
+            "chapas": 1120
           }
         ]
       },
       "total": {
-        "peso": 3541.9,
-        "chapas": 17625,
+        "peso": 3618.71,
+        "chapas": 18245,
         "velocidade": 0,
         "papeis": [
           {
@@ -15185,8 +15185,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 2205,
-            "peso": 576.73
+            "chapas": 2825,
+            "peso": 653.54
           },
           {
             "papel": "PW40B",
@@ -15217,8 +15217,8 @@
           },
           {
             "cliente": "VÔ CHICO",
-            "peso": 61.94,
-            "chapas": 500
+            "peso": 138.75,
+            "chapas": 1120
           }
         ]
       }
