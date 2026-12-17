@@ -14960,7 +14960,7 @@
       },
       "noite": {
         "peso": 5480.38,
-        "chapas": 28085,
+        "chapas": 28860,
         "velocidade": 0,
         "papeis": [
           {
@@ -14987,6 +14987,11 @@
             "papel": "P40B",
             "chapas": 5345,
             "peso": 525.42
+          },
+          {
+            "papel": "PW50BSIZE",
+            "chapas": 775,
+            "peso": 0.0
           }
         ],
         "clientes": [
@@ -15009,12 +15014,17 @@
             "cliente": "TOLECAIXAS",
             "peso": 525.42,
             "chapas": 5345
+          },
+          {
+            "cliente": "RR STELLA",
+            "peso": 0.0,
+            "chapas": 775
           }
         ]
       },
       "total": {
         "peso": 13018.0,
-        "chapas": 72185,
+        "chapas": 72960,
         "velocidade": 0,
         "papeis": [
           {
@@ -15051,6 +15061,11 @@
             "papel": "P55D",
             "chapas": 2030,
             "peso": 990.15
+          },
+          {
+            "papel": "PW50BSIZE",
+            "chapas": 775,
+            "peso": 0.0
           }
         ],
         "clientes": [
@@ -15088,6 +15103,11 @@
             "cliente": "CARTOMIL EMBALAGENS",
             "peso": 631.65,
             "chapas": 5320
+          },
+          {
+            "cliente": "RR STELLA",
+            "peso": 0.0,
+            "chapas": 775
           }
         ]
       }
