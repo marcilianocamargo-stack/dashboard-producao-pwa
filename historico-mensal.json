@@ -15194,27 +15194,27 @@
         ]
       },
       "noite": {
-        "peso": 313.72,
-        "chapas": 2865,
+        "peso": 437.0,
+        "chapas": 4030,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 2865,
-            "peso": 313.72
+            "chapas": 4030,
+            "peso": 437.0
           }
         ],
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 313.72,
-            "chapas": 2865
+            "peso": 437.0,
+            "chapas": 4030
           }
         ]
       },
       "total": {
-        "peso": 6059.62,
-        "chapas": 27770,
+        "peso": 6182.9,
+        "chapas": 28935,
         "velocidade": 0,
         "papeis": [
           {
@@ -15229,8 +15229,8 @@
           },
           {
             "papel": "P25B",
-            "chapas": 9280,
-            "peso": 1970.35
+            "chapas": 10445,
+            "peso": 2093.63
           },
           {
             "papel": "PW40B",
@@ -15261,8 +15261,8 @@
           },
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 1508.18,
-            "chapas": 6665
+            "peso": 1631.46,
+            "chapas": 7830
           },
           {
             "cliente": "CARPEL",
