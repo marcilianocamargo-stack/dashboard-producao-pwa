@@ -15115,7 +15115,7 @@
     "2026-12-17": {
       "data": "2026-12-17",
       "dia": {
-        "peso": 693.82,
+        "peso": 1029.03,
         "chapas": 5030,
         "velocidade": 0,
         "papeis": [
@@ -15127,19 +15127,19 @@
           {
             "papel": "PW40BSIZE",
             "chapas": 1700,
-            "peso": 0.0
+            "peso": 335.21
           }
         ],
         "clientes": [
           {
             "cliente": "RR STELLA",
-            "peso": 693.82,
+            "peso": 1029.03,
             "chapas": 5030
           }
         ]
       },
       "total": {
-        "peso": 693.82,
+        "peso": 1029.03,
         "chapas": 5030,
         "velocidade": 0,
         "papeis": [
@@ -15151,13 +15151,13 @@
           {
             "papel": "PW40BSIZE",
             "chapas": 1700,
-            "peso": 0.0
+            "peso": 335.21
           }
         ],
         "clientes": [
           {
             "cliente": "RR STELLA",
-            "peso": 693.82,
+            "peso": 1029.03,
             "chapas": 5030
           }
         ]
