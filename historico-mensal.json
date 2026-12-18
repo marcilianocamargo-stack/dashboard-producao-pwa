@@ -15374,14 +15374,19 @@
         ]
       },
       "noite": {
-        "peso": 1889.49,
-        "chapas": 12370,
+        "peso": 2038.89,
+        "chapas": 12755,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
             "chapas": 12370,
             "peso": 1889.49
+          },
+          {
+            "papel": "P55B",
+            "chapas": 385,
+            "peso": 149.4
           }
         ],
         "clientes": [
@@ -15399,12 +15404,17 @@
             "cliente": "FAVINCO EMBALAGENS",
             "peso": 114.63,
             "chapas": 1075
+          },
+          {
+            "cliente": "STAR VALE CARTONAGEM",
+            "peso": 149.4,
+            "chapas": 385
           }
         ]
       },
       "total": {
-        "peso": 8802.97,
-        "chapas": 49178,
+        "peso": 8952.37,
+        "chapas": 49563,
         "velocidade": 0,
         "papeis": [
           {
@@ -15434,8 +15444,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 8200,
-            "peso": 1773.79
+            "chapas": 8585,
+            "peso": 1923.19
           }
         ],
         "clientes": [
@@ -15478,6 +15488,11 @@
             "cliente": "PCBOX EMBALAGENS",
             "peso": 844.8,
             "chapas": 800
+          },
+          {
+            "cliente": "STAR VALE CARTONAGEM",
+            "peso": 149.4,
+            "chapas": 385
           }
         ]
       }
