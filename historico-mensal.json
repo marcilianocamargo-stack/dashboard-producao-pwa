@@ -15295,8 +15295,8 @@
     "2026-12-18": {
       "data": "2026-12-18",
       "dia": {
-        "peso": 2746.81,
-        "chapas": 17316,
+        "peso": 2901.76,
+        "chapas": 18946,
         "velocidade": 0,
         "papeis": [
           {
@@ -15316,8 +15316,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 7520,
-            "peso": 714.85
+            "chapas": 9150,
+            "peso": 869.8
           },
           {
             "papel": "P45B",
@@ -15348,8 +15348,8 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 144.49,
-            "chapas": 1520
+            "peso": 299.44,
+            "chapas": 3150
           },
           {
             "cliente": "RENOVAPEL",
@@ -15359,8 +15359,8 @@
         ]
       },
       "total": {
-        "peso": 2746.81,
-        "chapas": 17316,
+        "peso": 2901.76,
+        "chapas": 18946,
         "velocidade": 0,
         "papeis": [
           {
@@ -15380,8 +15380,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 7520,
-            "peso": 714.85
+            "chapas": 9150,
+            "peso": 869.8
           },
           {
             "papel": "P45B",
@@ -15412,8 +15412,8 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 144.49,
-            "chapas": 1520
+            "peso": 299.44,
+            "chapas": 3150
           },
           {
             "cliente": "RENOVAPEL",
