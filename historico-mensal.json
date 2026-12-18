@@ -15295,8 +15295,8 @@
     "2026-12-18": {
       "data": "2026-12-18",
       "dia": {
-        "peso": 4405.01,
-        "chapas": 22788,
+        "peso": 4569.41,
+        "chapas": 23548,
         "velocidade": 0,
         "papeis": [
           {
@@ -15326,8 +15326,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 3040,
-            "peso": 657.6
+            "chapas": 3800,
+            "peso": 822.0
           }
         ],
         "clientes": [
@@ -15343,8 +15343,8 @@
           },
           {
             "cliente": "TRF FOZ",
-            "peso": 942.78,
-            "chapas": 6040
+            "peso": 1107.18,
+            "chapas": 6800
           },
           {
             "cliente": "TRF CASCAVEL",
@@ -15374,8 +15374,8 @@
         ]
       },
       "total": {
-        "peso": 4405.01,
-        "chapas": 22788,
+        "peso": 4569.41,
+        "chapas": 23548,
         "velocidade": 0,
         "papeis": [
           {
@@ -15405,8 +15405,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 3040,
-            "peso": 657.6
+            "chapas": 3800,
+            "peso": 822.0
           }
         ],
         "clientes": [
@@ -15422,8 +15422,8 @@
           },
           {
             "cliente": "TRF FOZ",
-            "peso": 942.78,
-            "chapas": 6040
+            "peso": 1107.18,
+            "chapas": 6800
           },
           {
             "cliente": "TRF CASCAVEL",
