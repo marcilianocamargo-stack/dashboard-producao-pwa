@@ -15295,8 +15295,8 @@
     "2026-12-18": {
       "data": "2026-12-18",
       "dia": {
-        "peso": 6307.71,
-        "chapas": 32953,
+        "peso": 6486.85,
+        "chapas": 34093,
         "velocidade": 0,
         "papeis": [
           {
@@ -15316,8 +15316,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 14155,
-            "peso": 1656.31
+            "chapas": 15295,
+            "peso": 1835.45
           },
           {
             "papel": "P45B",
@@ -15348,8 +15348,8 @@
           },
           {
             "cliente": "TRF CASCAVEL",
-            "peso": 285.18,
-            "chapas": 3000
+            "peso": 464.32,
+            "chapas": 4140
           },
           {
             "cliente": "TRF PARAGUAY",
@@ -15374,8 +15374,8 @@
         ]
       },
       "total": {
-        "peso": 6307.71,
-        "chapas": 32953,
+        "peso": 6486.85,
+        "chapas": 34093,
         "velocidade": 0,
         "papeis": [
           {
@@ -15395,8 +15395,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 14155,
-            "peso": 1656.31
+            "chapas": 15295,
+            "peso": 1835.45
           },
           {
             "papel": "P45B",
@@ -15427,8 +15427,8 @@
           },
           {
             "cliente": "TRF CASCAVEL",
-            "peso": 285.18,
-            "chapas": 3000
+            "peso": 464.32,
+            "chapas": 4140
           },
           {
             "cliente": "TRF PARAGUAY",
