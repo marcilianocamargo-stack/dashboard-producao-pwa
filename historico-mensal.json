@@ -15295,14 +15295,14 @@
     "2026-12-18": {
       "data": "2026-12-18",
       "dia": {
-        "peso": 234.24,
-        "chapas": 3080,
+        "peso": 356.05,
+        "chapas": 4230,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 3080,
-            "peso": 234.24
+            "chapas": 4230,
+            "peso": 356.05
           }
         ],
         "clientes": [
@@ -15310,18 +15310,23 @@
             "cliente": "HARMONY EMBALAGENS",
             "peso": 234.24,
             "chapas": 3080
+          },
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 121.81,
+            "chapas": 1150
           }
         ]
       },
       "total": {
-        "peso": 234.24,
-        "chapas": 3080,
+        "peso": 356.05,
+        "chapas": 4230,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 3080,
-            "peso": 234.24
+            "chapas": 4230,
+            "peso": 356.05
           }
         ],
         "clientes": [
@@ -15329,6 +15334,11 @@
             "cliente": "HARMONY EMBALAGENS",
             "peso": 234.24,
             "chapas": 3080
+          },
+          {
+            "cliente": "FAVINCO EMBALAGENS",
+            "peso": 121.81,
+            "chapas": 1150
           }
         ]
       }
