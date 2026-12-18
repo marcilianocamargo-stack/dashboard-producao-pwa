@@ -15295,8 +15295,8 @@
     "2026-12-18": {
       "data": "2026-12-18",
       "dia": {
-        "peso": 2031.8,
-        "chapas": 9795,
+        "peso": 2174.39,
+        "chapas": 11295,
         "velocidade": 0,
         "papeis": [
           {
@@ -15313,6 +15313,11 @@
             "papel": "P50D",
             "chapas": 1040,
             "peso": 405.28
+          },
+          {
+            "papel": "P50B",
+            "chapas": 1500,
+            "peso": 142.59
           }
         ],
         "clientes": [
@@ -15325,12 +15330,17 @@
             "cliente": "FAVINCO EMBALAGENS",
             "peso": 1007.47,
             "chapas": 4595
+          },
+          {
+            "cliente": "TRF FOZ",
+            "peso": 142.59,
+            "chapas": 1500
           }
         ]
       },
       "total": {
-        "peso": 2031.8,
-        "chapas": 9795,
+        "peso": 2174.39,
+        "chapas": 11295,
         "velocidade": 0,
         "papeis": [
           {
@@ -15347,6 +15357,11 @@
             "papel": "P50D",
             "chapas": 1040,
             "peso": 405.28
+          },
+          {
+            "papel": "P50B",
+            "chapas": 1500,
+            "peso": 142.59
           }
         ],
         "clientes": [
@@ -15359,6 +15374,11 @@
             "cliente": "FAVINCO EMBALAGENS",
             "peso": 1007.47,
             "chapas": 4595
+          },
+          {
+            "cliente": "TRF FOZ",
+            "peso": 142.59,
+            "chapas": 1500
           }
         ]
       }
