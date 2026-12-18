@@ -15374,14 +15374,14 @@
         ]
       },
       "noite": {
-        "peso": 423.49,
-        "chapas": 2695,
+        "peso": 545.27,
+        "chapas": 3470,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 2695,
-            "peso": 423.49
+            "chapas": 3470,
+            "peso": 545.27
           }
         ],
         "clientes": [
@@ -15392,14 +15392,14 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 243.56,
-            "chapas": 1550
+            "peso": 365.34,
+            "chapas": 2325
           }
         ]
       },
       "total": {
-        "peso": 7336.97,
-        "chapas": 39503,
+        "peso": 7458.75,
+        "chapas": 40278,
         "velocidade": 0,
         "papeis": [
           {
@@ -15419,8 +15419,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 20705,
-            "peso": 2685.57
+            "chapas": 21480,
+            "peso": 2807.35
           },
           {
             "papel": "P45B",
@@ -15456,8 +15456,8 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 543.0,
-            "chapas": 4700
+            "peso": 664.78,
+            "chapas": 5475
           },
           {
             "cliente": "RENOVAPEL",
