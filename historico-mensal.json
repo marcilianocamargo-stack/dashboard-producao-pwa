@@ -15374,8 +15374,8 @@
         ]
       },
       "noite": {
-        "peso": 2564.79,
-        "chapas": 14205,
+        "peso": 2618.97,
+        "chapas": 14510,
         "velocidade": 0,
         "papeis": [
           {
@@ -15392,6 +15392,11 @@
             "papel": "P55D",
             "chapas": 625,
             "peso": 205.76
+          },
+          {
+            "papel": "P25B",
+            "chapas": 305,
+            "peso": 54.18
           }
         ],
         "clientes": [
@@ -15407,8 +15412,8 @@
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
-            "peso": 320.39,
-            "chapas": 1700
+            "peso": 374.57,
+            "chapas": 2005
           },
           {
             "cliente": "STAR VALE CARTONAGEM",
@@ -15418,14 +15423,14 @@
         ]
       },
       "total": {
-        "peso": 9478.27,
-        "chapas": 51013,
+        "peso": 9532.45,
+        "chapas": 51318,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P25B",
-            "chapas": 7921,
-            "peso": 1507.62
+            "chapas": 8226,
+            "peso": 1561.8
           },
           {
             "papel": "P55D",
@@ -15461,8 +15466,8 @@
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
-            "peso": 1327.86,
-            "chapas": 6295
+            "peso": 1382.04,
+            "chapas": 6600
           },
           {
             "cliente": "TRF FOZ",
