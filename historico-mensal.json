@@ -15374,8 +15374,8 @@
         ]
       },
       "noite": {
-        "peso": 5047.34,
-        "chapas": 27560,
+        "peso": 5266.34,
+        "chapas": 28655,
         "velocidade": 0,
         "papeis": [
           {
@@ -15385,8 +15385,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 11160,
-            "peso": 2459.54
+            "chapas": 12255,
+            "peso": 2678.54
           },
           {
             "papel": "P55D",
@@ -15407,8 +15407,8 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 1982.93,
-            "chapas": 12090
+            "peso": 2201.93,
+            "chapas": 13185
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
@@ -15428,8 +15428,8 @@
         ]
       },
       "total": {
-        "peso": 11960.82,
-        "chapas": 64368,
+        "peso": 12179.82,
+        "chapas": 65463,
         "velocidade": 0,
         "papeis": [
           {
@@ -15459,8 +15459,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 19360,
-            "peso": 4233.33
+            "chapas": 20455,
+            "peso": 4452.33
           }
         ],
         "clientes": [
@@ -15486,8 +15486,8 @@
           },
           {
             "cliente": "TRF PARAGUAY",
-            "peso": 2282.37,
-            "chapas": 15240
+            "peso": 2501.37,
+            "chapas": 16335
           },
           {
             "cliente": "RENOVAPEL",
