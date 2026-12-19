@@ -15374,8 +15374,8 @@
         ]
       },
       "noite": {
-        "peso": 3523.34,
-        "chapas": 19940,
+        "peso": 3756.34,
+        "chapas": 21105,
         "velocidade": 0,
         "papeis": [
           {
@@ -15385,8 +15385,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 3540,
-            "peso": 935.54
+            "chapas": 4705,
+            "peso": 1168.54
           },
           {
             "papel": "P55D",
@@ -15402,8 +15402,8 @@
         "clientes": [
           {
             "cliente": "TRF CASCAVEL",
-            "peso": 645.93,
-            "chapas": 3475
+            "peso": 878.93,
+            "chapas": 4640
           },
           {
             "cliente": "TRF PARAGUAY",
@@ -15428,8 +15428,8 @@
         ]
       },
       "total": {
-        "peso": 10436.82,
-        "chapas": 56748,
+        "peso": 10669.82,
+        "chapas": 57913,
         "velocidade": 0,
         "papeis": [
           {
@@ -15459,8 +15459,8 @@
           },
           {
             "papel": "P55B",
-            "chapas": 11740,
-            "peso": 2709.33
+            "chapas": 12905,
+            "peso": 2942.33
           }
         ],
         "clientes": [
@@ -15481,8 +15481,8 @@
           },
           {
             "cliente": "TRF CASCAVEL",
-            "peso": 1536.88,
-            "chapas": 10330
+            "peso": 1769.88,
+            "chapas": 11495
           },
           {
             "cliente": "TRF PARAGUAY",
