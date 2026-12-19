@@ -15374,8 +15374,8 @@
         ]
       },
       "noite": {
-        "peso": 6011.51,
-        "chapas": 33430,
+        "peso": 6129.97,
+        "chapas": 34195,
         "velocidade": 0,
         "papeis": [
           {
@@ -15400,8 +15400,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 4035,
-            "peso": 624.8
+            "chapas": 4800,
+            "peso": 743.26
           }
         ],
         "clientes": [
@@ -15432,14 +15432,14 @@
           },
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 745.17,
-            "chapas": 4775
+            "peso": 863.63,
+            "chapas": 5540
           }
         ]
       },
       "total": {
-        "peso": 12924.99,
-        "chapas": 70238,
+        "peso": 13043.45,
+        "chapas": 71003,
         "velocidade": 0,
         "papeis": [
           {
@@ -15454,8 +15454,8 @@
           },
           {
             "papel": "P50D",
-            "chapas": 5076,
-            "peso": 1030.27
+            "chapas": 5841,
+            "peso": 1148.73
           },
           {
             "papel": "P50B",
@@ -15476,8 +15476,8 @@
         "clientes": [
           {
             "cliente": "HARMONY EMBALAGENS",
-            "peso": 1769.5,
-            "chapas": 9975
+            "peso": 1887.96,
+            "chapas": 10740
           },
           {
             "cliente": "FAVINCO EMBALAGENS",
