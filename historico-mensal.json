@@ -15531,6 +15531,47 @@
           }
         ]
       }
+    },
+    "2026-12-19": {
+      "data": "2026-12-19",
+      "dia": {
+        "peso": 214.41,
+        "chapas": 380,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 380,
+            "peso": 214.41
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "PCBOX EMBALAGENS",
+            "peso": 214.41,
+            "chapas": 380
+          }
+        ]
+      },
+      "total": {
+        "peso": 214.41,
+        "chapas": 380,
+        "velocidade": 0,
+        "papeis": [
+          {
+            "papel": "P25B",
+            "chapas": 380,
+            "peso": 214.41
+          }
+        ],
+        "clientes": [
+          {
+            "cliente": "PCBOX EMBALAGENS",
+            "peso": 214.41,
+            "chapas": 380
+          }
+        ]
+      }
     }
   }
 }
