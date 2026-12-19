@@ -15374,14 +15374,14 @@
         ]
       },
       "noite": {
-        "peso": 9760.44,
-        "chapas": 55030,
+        "peso": 9953.51,
+        "chapas": 56585,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 13925,
-            "peso": 2082.56
+            "chapas": 15480,
+            "peso": 2275.63
           },
           {
             "papel": "P55B",
@@ -15437,14 +15437,14 @@
           },
           {
             "cliente": "TRF FOZ",
-            "peso": 193.07,
-            "chapas": 1555
+            "peso": 386.14,
+            "chapas": 3110
           }
         ]
       },
       "total": {
-        "peso": 16673.92,
-        "chapas": 91838,
+        "peso": 16866.99,
+        "chapas": 93393,
         "velocidade": 0,
         "papeis": [
           {
@@ -15464,8 +15464,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 31935,
-            "peso": 4344.64
+            "chapas": 33490,
+            "peso": 4537.71
           },
           {
             "papel": "P45B",
@@ -15491,8 +15491,8 @@
           },
           {
             "cliente": "TRF FOZ",
-            "peso": 3038.55,
-            "chapas": 17760
+            "peso": 3231.62,
+            "chapas": 19315
           },
           {
             "cliente": "TRF CASCAVEL",
