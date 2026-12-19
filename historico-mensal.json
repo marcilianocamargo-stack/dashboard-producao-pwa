@@ -15374,14 +15374,14 @@
         ]
       },
       "noite": {
-        "peso": 9567.37,
-        "chapas": 53475,
+        "peso": 9760.44,
+        "chapas": 55030,
         "velocidade": 0,
         "papeis": [
           {
             "papel": "P50B",
-            "chapas": 12370,
-            "peso": 1889.49
+            "chapas": 13925,
+            "peso": 2082.56
           },
           {
             "papel": "P55B",
@@ -15434,12 +15434,17 @@
             "cliente": "HARMONY EMBALAGENS",
             "peso": 3910.3,
             "chapas": 21920
+          },
+          {
+            "cliente": "TRF FOZ",
+            "peso": 193.07,
+            "chapas": 1555
           }
         ]
       },
       "total": {
-        "peso": 16480.85,
-        "chapas": 90283,
+        "peso": 16673.92,
+        "chapas": 91838,
         "velocidade": 0,
         "papeis": [
           {
@@ -15459,8 +15464,8 @@
           },
           {
             "papel": "P50B",
-            "chapas": 30380,
-            "peso": 4151.57
+            "chapas": 31935,
+            "peso": 4344.64
           },
           {
             "papel": "P45B",
@@ -15486,8 +15491,8 @@
           },
           {
             "cliente": "TRF FOZ",
-            "peso": 2845.48,
-            "chapas": 16205
+            "peso": 3038.55,
+            "chapas": 17760
           },
           {
             "cliente": "TRF CASCAVEL",
