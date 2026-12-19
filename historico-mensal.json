@@ -15535,8 +15535,8 @@
     "2026-12-19": {
       "data": "2026-12-19",
       "dia": {
-        "peso": 1646.74,
-        "chapas": 6600,
+        "peso": 1649.19,
+        "chapas": 6620,
         "velocidade": 0,
         "papeis": [
           {
@@ -15551,8 +15551,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 1500,
-            "peso": 184.07
+            "chapas": 1520,
+            "peso": 186.52
           }
         ],
         "clientes": [
@@ -15563,8 +15563,8 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 419.3,
-            "chapas": 4590
+            "peso": 421.75,
+            "chapas": 4610
           },
           {
             "cliente": "STAR VALE CARTONAGEM",
@@ -15574,8 +15574,8 @@
         ]
       },
       "total": {
-        "peso": 1646.74,
-        "chapas": 6600,
+        "peso": 1649.19,
+        "chapas": 6620,
         "velocidade": 0,
         "papeis": [
           {
@@ -15590,8 +15590,8 @@
           },
           {
             "papel": "PW40B",
-            "chapas": 1500,
-            "peso": 184.07
+            "chapas": 1520,
+            "peso": 186.52
           }
         ],
         "clientes": [
@@ -15602,8 +15602,8 @@
           },
           {
             "cliente": "DR EMBALAGENS",
-            "peso": 419.3,
-            "chapas": 4590
+            "peso": 421.75,
+            "chapas": 4610
           },
           {
             "cliente": "STAR VALE CARTONAGEM",
